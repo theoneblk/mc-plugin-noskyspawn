@@ -1,0 +1,19 @@
+name: NoSkySpawns
+version: "${version}"
+main: dev.example.noskyspawns.NoSkySpawnsPlugin
+api-version: "${apiVersion}"
+description: Restricts natural hostile mob spawning to locations without direct sky access.
+author: Example
+depend: [WorldCore]
+
+commands:
+  noskyspawns:
+    description: Check the spawn rule at your position or reload the config.
+    usage: /<command> <check|reload>
+    aliases: [nss]
+    permission: noskyspawns.admin
+
+permissions:
+  noskyspawns.admin:
+    description: Use /noskyspawns.
+    default: op

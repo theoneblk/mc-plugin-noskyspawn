@@ -1,0 +1,24 @@
+# Apply changes with /noskyspawns reload.
+
+# World names to exempt, for example [creative].
+ignored-worlds: []
+
+# The End has sky light, so restricting it stops Endermen from spawning
+# naturally on its surface. Applies to every End world, whatever its name.
+# Must be true or false (unquoted); anything else is ignored with a warning.
+restrict-the-end: false
+
+# Hostile mobs that may spawn naturally anywhere, for example
+# [PHANTOM, DROWNED]. To allow mobs only at their own structure, use
+# exempt-structures instead.
+exempt-mobs: []
+
+# Structures inside which the rule does not apply, so that pillagers, witches
+# and guardians keep spawning at their own structures. Use [] for none.
+# Data pack structures need their full name, such as mypack:tower.
+exempt-structures: [pillager_outpost, swamp_hut, monument]
+
+# Chance from 0 to 1 that a spawn the rule would block is let through.
+# The server keeps retrying until the mob cap is full, so mobs build up over
+# time: 0.1 gives far more than a tenth of the usual mobs. Start around 0.01.
+exposed-spawn-chance: 0.0
